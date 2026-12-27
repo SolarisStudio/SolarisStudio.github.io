@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ Site.Title }} | {{ Title }}</title>
+    <meta name="description" content="{{ Description }}">
+    {{< partial "uic-fonts" >}}
+    {{ HeadAssets }}
+  </head>
+  <body class="is-inner">
+    <a class="home-start-btn" href="{{ Prefix }}index.html">[ Home / Start ]</a>
+    <div class="inner-shell">
+      <main class="inner-main">
+        <article class="hugo-article">
+          <a class="back-to-blog-link" href="{{ Prefix }}pages/blog.html">&larr; All Posts</a>
+          <div class="article-meta">
+            <span>{{ DateDisplay }}</span>
+            <span aria-hidden="true">&middot;</span><span>{{ Author }}</span>
+            <span aria-hidden="true">&middot;</span>
+            <span>1 min read</span>
+            <span aria-hidden="true">&middot;</span><span>{{ Tags }}</span>
+          </div>
+          <h1 class="article-title">{{ Title }}</h1>
+          <p class="article-lead">{{ Excerpt }}</p>
+          <div class="hugo-prose">
+            {{ BodyContent }}
+          </div>
+          <nav class="article-pager" aria-label="Article navigation">
+            {{ for link in @pager }}
+              {{< component "pager-link" url="{{ link.url }}" title="{{ link.title }}" arrow_before="{{ arrow_before }}" arrow_after="{{ arrow_after }}" >}}
+            {{ end }}
+          </nav>
+        </article>
+      </main>
+    </div>
+    {{ BodyAssets }}
+  </body>
+</html>

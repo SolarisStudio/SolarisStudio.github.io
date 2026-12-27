@@ -1,0 +1,12 @@
+{
+  "name": "Home Menu Columns",
+  "slug": "home-columns",
+  "description": "Column headings for the home page navigation tray. Links match a column by the column field in Home Menu Links.",
+  "fields": ["heading", "url"],
+  "records": [
+    {"id": "column_1", "heading": "About Us", "url": "pages/about-us.html"},
+    {"id": "column_2", "heading": "Services", "url": "index.html"},
+    {"id": "column_3", "heading": "Projects", "url": "index.html"},
+    {"id": "column_4", "heading": "Resources", "url": "index.html"}
+  ]
+}

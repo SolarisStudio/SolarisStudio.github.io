@@ -1,0 +1,9 @@
+{
+  "name": "Home Settings",
+  "slug": "home-settings",
+  "description": "Hero overlay and toggle settings for the home stage (single record).",
+  "fields": ["toggle_label", "overlay_color", "hero_title"],
+  "records": [
+    {"id": "home_settings_1", "toggle_label": "[ Drop / Raise ]", "overlay_color": "#E8E5E5FF", "hero_title": "Solaris Software Studio"}
+  ]
+}

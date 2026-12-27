@@ -1,0 +1,10 @@
+<div class="footer-col">
+  <p class="footer-col-heading">{{ heading }}</p>
+  <ul>
+    {{ for link in collections.footer }}
+      {{ if link.parent == group }}
+        {{< component "footer-link" url="{{ link.url }}" label="{{ link.label }}" target="{{ link.target }}" >}}
+      {{ end }}
+    {{ end }}
+  </ul>
+</div>

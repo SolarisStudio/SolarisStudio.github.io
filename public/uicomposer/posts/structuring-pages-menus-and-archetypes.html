@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solaris Software Studio | Structuring Pages, Menus, and Archetypes for Editorial Teams</title>
+    <meta name="description" content="Using Hugo archetypes and TOML frontmatter to keep multi-author blogs and landing pages consistent.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css"/>
+
+  </head>
+  <body class="is-inner">
+    <a class="home-start-btn" href="../index.html">[ Home / Start ]</a>
+    <div class="inner-shell">
+      <main class="inner-main">
+        <article class="hugo-article">
+          <a class="back-to-blog-link" href="../pages/blog.html">&larr; All Posts</a>
+          <div class="article-meta">
+            <span>Nov 21, 2026</span>
+            <span aria-hidden="true">&middot;</span><span>Sora Lindqvist</span>
+            <span aria-hidden="true">&middot;</span>
+            <span>1 min read</span>
+            <span aria-hidden="true">&middot;</span><span>Hugo, Workflow, Markdown</span>
+          </div>
+          <h1 class="article-title">Structuring Pages, Menus, and Archetypes for Editorial Teams</h1>
+          <p class="article-lead">Using Hugo archetypes and TOML frontmatter to keep multi-author blogs and landing pages consistent.</p>
+          <div class="hugo-prose">
+            <p>Archetypes let contributors scaffold new articles with pre-populated frontmatter in a single command:</p>
+<pre><code>
+hugo new content blog/my-new-article.md
+</code></pre>
+<h2>Frontmatter Conventions</h2>
+<ol>
+<li>Keep <code>summary</code> to one concise sentence for the blog index.</li>
+<li>Assign clear <code>tags</code> so readers can filter essays by topic.</li>
+<li>Link pillar pages into <code>[[menus.main]]</code> columns so visitors discover them directly from the dropped navigation tray.</li>
+</ol>
+          </div>
+          <nav class="article-pager" aria-label="Article navigation">
+            
+              <a href="../posts/choreographing-clip-path-reveals.html">&larr; Choreographing Clip-Path Reveals Without Layout Thrash</a>
+
+            
+              <a href="../posts/stone-obsidian-and-heavy-display-type.html">Stone, Obsidian, and Heavy Display Type in Web Publishing &rarr;</a>
+
+            
+          </nav>
+        </article>
+      </main>
+    </div>
+    
+  </body>
+</html>

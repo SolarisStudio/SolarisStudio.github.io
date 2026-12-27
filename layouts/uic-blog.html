@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ Site.Title }} | {{ Title }}</title>
+    <meta name="description" content="{{ Description }}">
+    {{< partial "uic-fonts" >}}
+    {{ HeadAssets }}
+  </head>
+  <body class="is-inner">
+    <a class="home-start-btn" href="{{ Prefix }}index.html">[ Home / Start ]</a>
+    <div class="inner-shell">
+      <main class="inner-main">
+        <div class="blog-header">
+          {{ for s in collections.site-settings }}
+            <p class="section-kicker">{{ s.blog_kicker }}</p>
+          {{ end }}
+          <h1 class="article-title">{{ Title }}</h1>
+          <p class="article-lead">{{ Excerpt }}</p>
+        </div>
+        <div class="blog-list">
+          {{ for post in @posts }}
+            {{< component "blog-row" Title="{{ post.title }}" url="{{ post.url }}" DateDisplay="{{ post.date_display }}" Author="{{ post.author }}" Tags="{{ post.tags }}" Excerpt="{{ post.excerpt }}" >}}
+          {{ end }}
+        </div>
+        {{ BodyContent }}
+      </main>
+    </div>
+    {{ BodyAssets }}
+  </body>
+</html>

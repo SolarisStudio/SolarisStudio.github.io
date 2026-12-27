@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Solaris Software Studio</title>
+  <link>https://solarissoftwarestudio.github.io/</link>
+  <description>Software Hottest Software</description>
+  <language>en-us</language>
+  <item>
+    <title>Introducing WebComposer: Our Static Site Builder</title>
+    <link>https://solarissoftwarestudio.github.io/posts/introducing-webcomposer.html</link>
+    <guid isPermaLink="true">https://solarissoftwarestudio.github.io/posts/introducing-webcomposer.html</guid>
+    <pubDate>2026-12-27</pubDate>
+    <category>Articles</category>
+    <description>Why we built WebComposer, a Hugo-inspired static site builder combining modular templates, flat JSON collections, and straightforward static exports.</description>
+  </item>
+  <item>
+    <title>Turning a Matter.js Canvas into a Dynamic Hugo Theme</title>
+    <link>https://solarissoftwarestudio.github.io/posts/turning-matterjs-canvas-into-hugo-theme.html</link>
+    <guid isPermaLink="true">https://solarissoftwarestudio.github.io/posts/turning-matterjs-canvas-into-hugo-theme.html</guid>
+    <pubDate>2026-12-10</pubDate>
+    <category>Articles</category>
+    <description>How we mapped the 4-column GSAP navigation reveal and floating rigid-body cards directly onto hugo.toml menus and site parameters.</description>
+  </item>
+  <item>
+    <title>Stone, Obsidian, and Heavy Display Type in Web Publishing</title>
+    <link>https://solarissoftwarestudio.github.io/posts/stone-obsidian-and-heavy-display-type.html</link>
+    <guid isPermaLink="true">https://solarissoftwarestudio.github.io/posts/stone-obsidian-and-heavy-display-type.html</guid>
+    <pubDate>2026-12-02</pubDate>
+    <category>Articles</category>
+    <description>Balancing high-contrast Archivo Black headlines with quiet monospace metadata and generous reading measure.</description>
+  </item>
+  <item>
+    <title>Structuring Pages, Menus, and Archetypes for Editorial Teams</title>
+    <link>https://solarissoftwarestudio.github.io/posts/structuring-pages-menus-and-archetypes.html</link>
+    <guid isPermaLink="true">https://solarissoftwarestudio.github.io/posts/structuring-pages-menus-and-archetypes.html</guid>
+    <pubDate>2026-11-21</pubDate>
+    <category>Articles</category>
+    <description>Using Hugo archetypes and TOML frontmatter to keep multi-author blogs and landing pages consistent.</description>
+  </item>
+  <item>
+    <title>Choreographing Clip-Path Reveals Without Layout Thrash</title>
+    <link>https://solarissoftwarestudio.github.io/posts/choreographing-clip-path-reveals.html</link>
+    <guid isPermaLink="true">https://solarissoftwarestudio.github.io/posts/choreographing-clip-path-reveals.html</guid>
+    <pubDate>2026-11-08</pubDate>
+    <category>Articles</category>
+    <description>Notes on pairing polygon clip-path transitions with Matter.js wall bounds across desktop and mobile viewports.</description>
+  </item>
+</channel>
+</rss>

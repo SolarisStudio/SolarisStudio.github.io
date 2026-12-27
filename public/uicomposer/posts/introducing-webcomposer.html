@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solaris Software Studio | Introducing WebComposer: Our Static Site Builder</title>
+    <meta name="description" content="Why we built WebComposer, a Hugo-inspired static site builder combining modular templates, flat JSON collections, and straightforward static exports.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css"/>
+
+  </head>
+  <body class="is-inner">
+    <a class="home-start-btn" href="../index.html">[ Home / Start ]</a>
+    <div class="inner-shell">
+      <main class="inner-main">
+        <article class="hugo-article">
+          <a class="back-to-blog-link" href="../pages/blog.html">&larr; All Posts</a>
+          <div class="article-meta">
+            <span>Dec 27, 2026</span>
+            <span aria-hidden="true">&middot;</span><span>Solaris Software Studio</span>
+            <span aria-hidden="true">&middot;</span>
+            <span>1 min read</span>
+            <span aria-hidden="true">&middot;</span><span>WebComposer, Static Sites, Tooling</span>
+          </div>
+          <h1 class="article-title">Introducing WebComposer: Our Static Site Builder</h1>
+          <p class="article-lead">Why we built WebComposer, a Hugo-inspired static site builder combining modular templates, flat JSON collections, and straightforward static exports.</p>
+          <div class="hugo-prose">
+            <p>Modern websites do not always need a heavy database, plugin marketplace, or runtime server to feel expressive. We built <strong>WebComposer</strong> to bring the clarity of Hugo-style static publishing together with modular components and structured data collections.</p>
+<h2>Why Another Static Site Builder?</h2>
+<p>When shipping studio sites and client launches, we wanted a workflow where developers could still write plain HTML, CSS, and JavaScript while editors could update pages, blog dispatches, navigation, and structured content without wrestling with complex build scripts.</p>
+<p>WebComposer keeps the entire site legible on disk:</p>
+<ul>
+<li><strong>One config file:</strong> <code>uicomposer.toml</code> defines site metadata, default layouts, global styles, and the export directory.</li>
+<li><strong>Plain Markdown content:</strong> Pages live in <code>content/pages/</code> and articles live in <code>content/posts/</code>, complete with readable frontmatter.</li>
+<li><strong>Flat JSON datasets:</strong> Collections in <code>data/</code> power dynamic menus, home cards, and site-wide settings directly inside templates.</li>
+</ul>
+<h2>Reusable Templates Without Lock-In</h2>
+<p>Templates stay intentionally close to standard HTML. Layouts pull in shared partials and parameterized components using concise directives:</p>
+<pre><code>
+&lt;div class="content"&gt;
+  {{ for col in collections.footer }}
+    {{ if col.type == "column" }}
+      {{&lt; component "menu-column" heading="{{ col.label }}" heading_url="{{ col.url }}" &gt;}}
+    {{ end }}
+  {{ end }}
+&lt;/div&gt;
+</code></pre>
+<p>Because a single JSON collection like <code>data/footer.json</code> can model both top-level headings and child links, updating site navigation no longer means keeping duplicated datasets in sync.</p>
+<h2>Zero-Runtime Output</h2>
+<p>Every build compiles straight into static files inside <code>public/uicomposer/</code>—ready to host on GitHub Pages or any static server with fast page loads and a tiny operational footprint.</p>
+<blockquote><p>Clean architecture starts with readable files: Markdown for prose, JSON for structured data, and plain HTML/CSS for presentation.</p></blockquote>
+<p>Explore the full overview on our new <a href="../pages/webcomposer.html">WebComposer page</a>, or <a href="../pages/contact.html">get in touch</a> if you want WebComposer set up for your next site.</p>
+          </div>
+          <nav class="article-pager" aria-label="Article navigation">
+            
+              <a href="../posts/turning-matterjs-canvas-into-hugo-theme.html">&larr; Turning a Matter.js Canvas into a Dynamic Hugo Theme</a>
+
+            
+          </nav>
+        </article>
+      </main>
+    </div>
+    
+  </body>
+</html>

@@ -1,0 +1,7 @@
+<div class="content">
+  {{ for col in collections.footer }}
+    {{ if col.type == "column" }}
+      {{< component "menu-column" heading="{{ col.label }}" heading_url="{{ col.url }}" >}}
+    {{ end }}
+  {{ end }}
+</div>

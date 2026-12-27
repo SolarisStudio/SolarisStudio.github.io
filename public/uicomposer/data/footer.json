@@ -1,0 +1,29 @@
+{
+  "name": "Footer Links",
+  "slug": "footer",
+  "description": "Footer and home page navigation links managed from Nav & Footer. Use type 'column' for top-level headings (with parent empty and url set to the heading link) and type 'link' for child links (with parent matching a column label).",
+  "fields": ["label", "url", "target", "parent", "type"],
+  "records": [
+    {"id": "ftr_col_1", "label": "About Us", "url": "pages/about-us.html", "target": "_self", "parent": "", "type": "column"},
+    {"id": "ftr_col_2", "label": "Services", "url": "index.html", "target": "_self", "parent": "", "type": "column"},
+    {"id": "ftr_col_3", "label": "Products", "url": "pages/webcomposer.html", "target": "_self", "parent": "", "type": "column"},
+    {"id": "ftr_col_4", "label": "Resources", "url": "index.html", "target": "_self", "parent": "", "type": "column"},
+    {"id": "ftr_1", "label": "Our Team", "url": "pages/our-team.html", "target": "_self", "parent": "About Us", "type": "link"},
+    {"id": "ftr_2", "label": "Our Mission", "url": "pages/our-mission.html", "target": "_self", "parent": "About Us", "type": "link"},
+    {"id": "ftr_3", "label": "Careers", "url": "pages/careers.html", "target": "_self", "parent": "About Us", "type": "link"},
+    {"id": "ftr_4", "label": "Contact", "url": "pages/contact.html", "target": "_self", "parent": "About Us", "type": "link"},
+    {"id": "ftr_5", "label": "Web Development", "url": "pages/web-development.html", "target": "_self", "parent": "Services", "type": "link"},
+    {"id": "ftr_6", "label": "Mobile Apps", "url": "pages/mobile-apps.html", "target": "_self", "parent": "Services", "type": "link"},
+    {"id": "ftr_7", "label": "UI/UX Design", "url": "pages/ui-ux-design.html", "target": "_self", "parent": "Services", "type": "link"},
+    {"id": "ftr_8", "label": "Backend systems", "url": "pages/seo-optimization.html", "target": "_self", "parent": "Services", "type": "link"},
+    {"id": "ftr_17", "label": "WebComposer", "url": "pages/webcomposer.html", "target": "_self", "parent": "Products", "type": "link"},
+    {"id": "ftr_9", "label": "E-commerce", "url": "pages/e-commerce.html", "target": "_self", "parent": "Products", "type": "link"},
+    {"id": "ftr_10", "label": "Portfolio", "url": "pages/portfolio.html", "target": "_self", "parent": "Products", "type": "link"},
+    {"id": "ftr_11", "label": "Blog", "url": "pages/blog.html", "target": "_self", "parent": "Products", "type": "link"},
+    {"id": "ftr_12", "label": "Landing Pages", "url": "pages/landing-pages.html", "target": "_self", "parent": "Products", "type": "link"},
+    {"id": "ftr_13", "label": "Tutorials", "url": "pages/tutorials.html", "target": "_self", "parent": "Resources", "type": "link"},
+    {"id": "ftr_14", "label": "Documentation", "url": "pages/documentation.html", "target": "_self", "parent": "Resources", "type": "link"},
+    {"id": "ftr_15", "label": "Community", "url": "pages/community.html", "target": "_self", "parent": "Resources", "type": "link"},
+    {"id": "ftr_16", "label": "Support", "url": "pages/support.html", "target": "_self", "parent": "Resources", "type": "link"}
+  ]
+}

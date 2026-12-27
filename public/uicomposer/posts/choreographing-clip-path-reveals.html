@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solaris Software Studio | Choreographing Clip-Path Reveals Without Layout Thrash</title>
+    <meta name="description" content="Notes on pairing polygon clip-path transitions with Matter.js wall bounds across desktop and mobile viewports.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css"/>
+
+  </head>
+  <body class="is-inner">
+    <a class="home-start-btn" href="../index.html">[ Home / Start ]</a>
+    <div class="inner-shell">
+      <main class="inner-main">
+        <article class="hugo-article">
+          <a class="back-to-blog-link" href="../pages/blog.html">&larr; All Posts</a>
+          <div class="article-meta">
+            <span>Nov 8, 2026</span>
+            <span aria-hidden="true">&middot;</span><span>Elena Vance</span>
+            <span aria-hidden="true">&middot;</span>
+            <span>1 min read</span>
+            <span aria-hidden="true">&middot;</span><span>GSAP, Performance</span>
+          </div>
+          <h1 class="article-title">Choreographing Clip-Path Reveals Without Layout Thrash</h1>
+          <p class="article-lead">Notes on pairing polygon clip-path transitions with Matter.js wall bounds across desktop and mobile viewports.</p>
+          <div class="hugo-prose">
+            <p>When the overlay transitions from full-bleed <code>polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)</code> down to the lower 40% tray <code>polygon(5% 60%, 95% 60%, 95% 100%, 5% 100%)</code>, the Matter.js side walls align precisely with the 5% and 95% horizontal insets.</p>
+<p>That alignment keeps tumbling cards visually contained inside the stone tray while the black upper stage reveals the four navigation columns.</p>
+          </div>
+          <nav class="article-pager" aria-label="Article navigation">
+            
+              <a href="../posts/structuring-pages-menus-and-archetypes.html">Structuring Pages, Menus, and Archetypes for Editorial Teams &rarr;</a>
+
+            
+          </nav>
+        </article>
+      </main>
+    </div>
+    
+  </body>
+</html>

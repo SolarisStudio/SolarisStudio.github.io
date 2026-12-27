@@ -1,0 +1,7 @@
+# Mobile Apps
+
+Every layout is tuned for portrait touch viewports, fluid clip-path transitions, and crisp legibility on small screens.
+
+- Responsive 2-column mobile navigation grids
+- Touch-safe targets and GPU-composited animations
+- Offline caching strategies for editorial archives

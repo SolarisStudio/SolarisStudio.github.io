@@ -1,0 +1,24 @@
+{
+  "name": "Home Menu Links",
+  "slug": "home-links",
+  "description": "Links revealed under each home page menu column. Set column to the matching heading in Home Menu Columns.",
+  "fields": ["column", "label", "url", "target"],
+  "records": [
+    {"id": "link_1", "column": "About Us", "label": "Our Team", "url": "pages/our-team.html", "target": "_self"},
+    {"id": "link_2", "column": "About Us", "label": "Our Mission", "url": "pages/our-mission.html", "target": "_self"},
+    {"id": "link_3", "column": "About Us", "label": "Careers", "url": "pages/careers.html", "target": "_self"},
+    {"id": "link_4", "column": "About Us", "label": "Contact", "url": "pages/contact.html", "target": "_self"},
+    {"id": "link_5", "column": "Services", "label": "Web Development", "url": "pages/web-development.html", "target": "_self"},
+    {"id": "link_6", "column": "Services", "label": "Mobile Apps", "url": "pages/mobile-apps.html", "target": "_self"},
+    {"id": "link_7", "column": "Services", "label": "UI/UX Design", "url": "pages/ui-ux-design.html", "target": "_self"},
+    {"id": "link_8", "column": "Services", "label": "Backend systems", "url": "pages/seo-optimization.html", "target": "_self"},
+    {"id": "link_9", "column": "Projects", "label": "E-commerce", "url": "pages/e-commerce.html", "target": "_self"},
+    {"id": "link_10", "column": "Projects", "label": "Portfolio", "url": "pages/portfolio.html", "target": "_self"},
+    {"id": "link_11", "column": "Projects", "label": "Blog", "url": "pages/blog.html", "target": "_self"},
+    {"id": "link_12", "column": "Projects", "label": "Landing Pages", "url": "pages/landing-pages.html", "target": "_self"},
+    {"id": "link_13", "column": "Resources", "label": "Tutorials", "url": "pages/tutorials.html", "target": "_self"},
+    {"id": "link_14", "column": "Resources", "label": "Documentation", "url": "pages/documentation.html", "target": "_self"},
+    {"id": "link_15", "column": "Resources", "label": "Community", "url": "pages/community.html", "target": "_self"},
+    {"id": "link_16", "column": "Resources", "label": "Support", "url": "pages/support.html", "target": "_self"}
+  ]
+}

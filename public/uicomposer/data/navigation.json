@@ -1,0 +1,13 @@
+{
+  "name": "Navigation",
+  "slug": "navigation",
+  "description": "Header menu links managed from Nav & Footer.",
+  "fields": ["label", "url", "target"],
+  "records": [
+    {"id": "nav_1", "label": "Home", "url": "index.html", "target": "_self"},
+    {"id": "nav_2", "label": "About", "url": "pages/about-us.html", "target": "_self"},
+    {"id": "nav_3", "label": "Services", "url": "pages/web-development.html", "target": "_self"},
+    {"id": "nav_4", "label": "Blog", "url": "pages/blog.html", "target": "_self"},
+    {"id": "nav_5", "label": "Contact", "url": "pages/contact.html", "target": "_self"}
+  ]
+}

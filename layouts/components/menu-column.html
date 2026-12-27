@@ -1,0 +1,8 @@
+<div class="col">
+  <div class="line"><p onclick="goTo('{{ heading_url }}')">{{ heading }}</p></div>
+  {{ for link in collections.footer }}
+    {{ if link.parent == heading }}
+      {{< component "menu-link" url="{{ link.url }}" label="{{ link.label }}" target="{{ link.target }}" >}}
+    {{ end }}
+  {{ end }}
+</div>

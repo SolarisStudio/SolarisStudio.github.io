@@ -1,0 +1,5 @@
+<nav class="uic-pager" aria-label="Pagination">
+  {{ for p in 1..5 }}
+    <a class="uic-pager-btn" href="{{ base_url }}{{ p }}">{{ p }}</a>
+  {{ end }}
+</nav>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solaris Software Studio | Turning a Matter.js Canvas into a Dynamic Hugo Theme</title>
+    <meta name="description" content="How we mapped the 4-column GSAP navigation reveal and floating rigid-body cards directly onto hugo.toml menus and site parameters.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css"/>
+
+  </head>
+  <body class="is-inner">
+    <a class="home-start-btn" href="../index.html">[ Home / Start ]</a>
+    <div class="inner-shell">
+      <main class="inner-main">
+        <article class="hugo-article">
+          <a class="back-to-blog-link" href="../pages/blog.html">&larr; All Posts</a>
+          <div class="article-meta">
+            <span>Dec 10, 2026</span>
+            <span aria-hidden="true">&middot;</span><span>Elena Vance</span>
+            <span aria-hidden="true">&middot;</span>
+            <span>1 min read</span>
+            <span aria-hidden="true">&middot;</span><span>Hugo, Matter.js, GSAP</span>
+          </div>
+          <h1 class="article-title">Turning a Matter.js Canvas into a Dynamic Hugo Theme</h1>
+          <p class="article-lead">How we mapped the 4-column GSAP navigation reveal and floating rigid-body cards directly onto hugo.toml menus and site parameters.</p>
+          <div class="hugo-prose">
+            <p>Static site generators are often associated with predictable header-and-sidebar blogs. Yet Hugo's Go templates give us complete control over the DOM without sacrificing millisecond build times.</p>
+<h2>Preserving the Physics Stage</h2>
+<p>The home template keeps the exact <strong>Matter.js</strong> rigid-body simulation and <strong>GSAP</strong> clip-path reveal from the base template. Instead of hardcoding links in HTML, <code>layouts/index.html</code> iterates over <code>site.Menus.main</code>:</p>
+<pre><code>
+{{ range site.Menus.main }}
+  &lt;div class="col"&gt;
+    &lt;div class="line"&gt;&lt;p&gt;{{ .Name }}&lt;/p&gt;&lt;/div&gt;
+    {{ range .Children }}
+      &lt;div class="line"&gt;&lt;p&gt;&lt;a href="{{ .URL }}"&gt;{{ .Name }}&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
+    {{ end }}
+  &lt;/div&gt;
+{{ end }}
+</code></pre>
+<h2>Why Parent-Child Menus Fit Multi-Column Navigation</h2>
+<p>By treating each top-level <code>[[menus.main]]</code> entry as a column heading and each child entry as a revealed line item, editors can reorganize site navigation purely from <code>hugo.toml</code>.</p>
+<blockquote><p>Every column heading remains visually grounded while child items route directly to rendered Markdown pages and blog dispatches.</p></blockquote>
+          </div>
+          <nav class="article-pager" aria-label="Article navigation">
+            
+              <a href="../posts/stone-obsidian-and-heavy-display-type.html">&larr; Stone, Obsidian, and Heavy Display Type in Web Publishing</a>
+
+            
+              <a href="../posts/introducing-webcomposer.html">Introducing WebComposer: Our Static Site Builder &rarr;</a>
+
+            
+          </nav>
+        </article>
+      </main>
+    </div>
+    
+  </body>
+</html>

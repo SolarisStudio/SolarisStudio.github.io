@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="{{ site.LanguageCode | default "en" }}">
+  <head>
+    {{ partial "head.html" . }}
+    {{ with .Params.css }}
+      <style>
+        {{ . | safeCSS }}
+      </style>
+    {{ end }}
+    {{ with .Params.on_mobile_css }}
+      <style>
+        @media (max-width: 768px) {
+          {{ . | safeCSS }}
+        }
+      </style>
+    {{ end }}
+  </head>
+  <body class="{{ if .IsHome }}is-home{{ else }}is-inner{{ end }}">
+    {{ block "main" . }}{{ end }}
+  </body>
+
+</html>

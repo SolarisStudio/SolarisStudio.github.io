@@ -1,0 +1,11 @@
+# UIComposer Site Configuration
+title = "Solaris Software Studio"
+tagline = "Software Hottest Software"
+site_url = "https://solarissoftwarestudio.github.io"
+admin_user = "solaris"
+admin_email = ""
+home_slug = "_index"
+default_layout = "uic-page"
+global_css = "assets/css/style.css"
+global_js = ""
+out_dir = "public/uicomposer"

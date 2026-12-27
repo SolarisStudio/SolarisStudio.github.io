@@ -1,0 +1,9 @@
+{
+  "name": "Site Settings",
+  "slug": "site-settings",
+  "description": "Site chrome labels. The url field is the header action link and is auto-prefixed per page.",
+  "fields": ["header_action_label", "url", "blog_kicker", "footer_links_heading"],
+  "records": [
+    {"id": "site_settings_1", "header_action_label": "Start a Project", "url": "pages/contact.html", "blog_kicker": "Dispatches & Essays", "footer_links_heading": "Explore"}
+  ]
+}

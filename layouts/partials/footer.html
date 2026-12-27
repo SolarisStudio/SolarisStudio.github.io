@@ -1,0 +1,24 @@
+<footer class="site-footer">
+  <div class="footer-columns">
+    <div class="footer-col footer-brand-col">
+      <p class="footer-col-heading">{{ Site.Title }}</p>
+      <p class="footer-tagline">{{ Site.Tagline }}</p>
+    </div>
+    <div class="footer-col footer-links-col">
+      <p class="footer-col-heading">{{ for s in collections.site-settings }}{{ s.footer_links_heading }}{{ end }}</p>
+      <ul class="footer-link-grid">
+        {{ for link in collections.footer }}
+          {{ if link.parent }}
+            {{< component "footer-link" label="{{ link.label }}" url="{{ link.url }}" target="{{ link.target }}" >}}
+          {{ end }}
+        {{ else }}
+          <li><a href="{{ Prefix }}index.html">Home</a></li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+  <div class="footer-meta">
+    <span>&copy; {{ Site.Title }}</span>
+    <span>{{ copyright }}</span>
+  </div>
+</footer>

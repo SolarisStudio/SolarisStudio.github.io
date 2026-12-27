@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ Site.Title }} | Home</title>
+    <meta name="description" content="{{ Description }}">
+    {{< partial "uic-fonts" >}}
+    {{ HeadAssets }}
+  </head>
+  <body class="is-home">
+    <div class="container">
+      {{ for s in collections.home-settings }}
+        <button id="toggle-btn">{{ s.toggle_label }}</button>
+      {{ end }}
+      {{ for card in collections.home-cards }}
+        {{< component "home-card" card_class="{{ card.class }}" label="{{ card.label }}" image="{{ card.image }}" >}}
+      {{ end }}
+    </div>
+
+    {{ for s in collections.home-settings }}
+      <div class="overlay" style="background: {{ s.overlay_color }};">
+        <h1>{{ s.hero_title }}</h1>
+      </div>
+    {{ end }}
+
+    {{< partial "uic-home-menu" >}}
+
+    {{ BodyAssets }}
+  </body>
+</html>

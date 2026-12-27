@@ -1,0 +1,20 @@
+{
+  "name": "Home Cards",
+  "slug": "home-cards",
+  "description": "Floating cards on the home stage. The class field maps each card to its CSS position (item-1 through item-12).",
+  "fields": ["class", "label", "image"],
+  "records": [
+    {"id": "card_1", "class": "item-1", "label": "Studio Desk 01", "image": "uploads/images/glang.png"},
+    {"id": "card_2", "class": "item-2", "label": "Concrete Atrium", "image": "uploads/images/SolarisLogo.png"},
+    {"id": "card_3", "class": "item-3", "label": "Medium Format", "image": "uploads/images/java.png"},
+    {"id": "card_4", "class": "item-4", "label": "Type Proof 04", "image": "uploads/images/chevron-up.png"},
+    {"id": "card_5", "class": "item-5", "label": "Frosted Glass", "image": "uploads/images/rust.png"},
+    {"id": "card_6", "class": "item-6", "label": "Gallery North", "image": "uploads/images/typescript.png"},
+    {"id": "card_7", "class": "item-7", "label": "Editorial 07", "image": "uploads/images/javascript.png"},
+    {"id": "card_8", "class": "item-8", "label": "Monolith Hall", "image": "uploads/images/html.png"},
+    {"id": "card_9", "class": "item-9", "label": "Camera Study", "image": "uploads/images/cpp.png"},
+    {"id": "card_10", "class": "item-10", "label": "Grid Sheet", "image": "uploads/images/android.png"},
+    {"id": "card_11", "class": "item-11", "label": "Director 11", "image": "uploads/images/linux.png"},
+    {"id": "card_12", "class": "item-12", "label": "Skylight Room", "image": "uploads/images/chevron-down.png"}
+  ]
+}
