@@ -1,0 +1,254 @@
+baseURL = "https://solarissoftwarestudio.github.io"
+languageCode = "en-us"
+title = "Solaris Software Studio"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[params]
+  heroTitle = "Solaris Software Studio"
+  toggleLabel = "[ Drop / Raise ]"
+  returnHome = "[ Home / Start ]"
+  tagline = "Software Hottest Software"
+  overlayColor = "#E8E5E5FF"
+
+[[params.cards]]
+  id = "item-1"
+  label = "Studio Desk 01"
+  image = "/src/assets/images/glang.png"
+  top = "30%"
+  left = "10%"
+  mobileTop = "48%"
+  mobileLeft = "6%"
+
+[[params.cards]]
+  id = "item-2"
+  label = "Concrete Atrium"
+  image = "/src/assets/images/Logo+Wordmark.png"
+  top = "10.5%"
+  left = "15%"
+  mobileTop = "14%"
+  mobileLeft = "8%"
+
+[[params.cards]]
+  id = "item-3"
+  label = "Medium Format"
+  image = "/src/assets/images/java.png"
+  top = "20%"
+  left = "20%"
+  mobileTop = "26%"
+  mobileLeft = "16%"
+
+[[params.cards]]
+  id = "item-4"
+  label = "Type Proof 04"
+  image = "/src/assets/images/chevron-up.png"
+  top = "10%"
+  left = "40%"
+  mobileTop = "10%"
+  mobileLeft = "38%"
+
+[[params.cards]]
+  id = "item-5"
+  label = "Frosted Glass"
+  image = "/src/assets/images/rust.png"
+  top = "35%"
+  left = "42%"
+  mobileTop = "34%"
+  mobileLeft = "35%"
+
+[[params.cards]]
+  id = "item-6"
+  label = "Gallery North"
+  image = "/src/assets/images/typescript.png"
+  top = "25%"
+  left = "50%"
+  mobileTop = "28%"
+  mobileLeft = "52%"
+
+[[params.cards]]
+  id = "item-7"
+  label = "Editorial 07"
+  image = "/src/assets/images/javascript.png"
+  top = "42.5%"
+  left = "45%"
+  mobileTop = "42%"
+  mobileLeft = "48%"
+
+[[params.cards]]
+  id = "item-8"
+  label = "Monolith Hall"
+  image = "/src/assets/images/html.png"
+  top = "20%"
+  left = "62.5%"
+  mobileTop = "18%"
+  mobileLeft = "62%"
+
+[[params.cards]]
+  id = "item-9"
+  label = "Camera Study"
+  image = "/src/assets/images/cpp.png"
+  top = "55%"
+  left = "65%"
+  mobileTop = "58%"
+  mobileLeft = "58%"
+
+[[params.cards]]
+  id = "item-10"
+  label = "Grid Sheet"
+  image = "/src/assets/images/android.png"
+  top = "27.5%"
+  left = "72%"
+  mobileTop = "25%"
+  mobileLeft = "72%"
+
+[[params.cards]]
+  id = "item-11"
+  label = "Director 11"
+  image = "/src/assets/images/linux.png"
+  top = "37.5%"
+  left = "78%"
+  mobileTop = "38%"
+  mobileLeft = "76%"
+
+[[params.cards]]
+  id = "item-12"
+  label = "Skylight Room"
+  image = "/src/assets/images/chevron-down.png"
+  top = "65%"
+  left = "75%"
+  mobileTop = "64%"
+  mobileLeft = "72%"
+
+[[menus.main]]
+  identifier = "about-us"
+  name = "About Us"
+  url = "/about-us/"
+  weight = 10
+
+[[menus.main]]
+  parent = "about-us"
+  identifier = "our-team"
+  name = "Our Team"
+  url = "/our-team/"
+  weight = 1
+
+[[menus.main]]
+  parent = "about-us"
+  identifier = "our-mission"
+  name = "Our Mission"
+  url = "/our-mission/"
+  weight = 2
+
+[[menus.main]]
+  parent = "about-us"
+  identifier = "careers"
+  name = "Careers"
+  url = "/careers/"
+  weight = 3
+
+[[menus.main]]
+  parent = "about-us"
+  identifier = "contact"
+  name = "Contact"
+  url = "/contact/"
+  weight = 4
+
+[[menus.main]]
+  identifier = "services"
+  name = "Services"
+  weight = 20
+
+[[menus.main]]
+  parent = "services"
+  identifier = "web-development"
+  name = "Web Development"
+  url = "/web-development/"
+  weight = 1
+
+[[menus.main]]
+  parent = "services"
+  identifier = "mobile-apps"
+  name = "Mobile Apps"
+  url = "/mobile-apps/"
+  weight = 2
+
+[[menus.main]]
+  parent = "services"
+  identifier = "ui-ux-design"
+  name = "UI/UX Design"
+  url = "/ui-ux-design/"
+  weight = 3
+
+[[menus.main]]
+  parent = "services"
+  identifier = "seo-optimization"
+  name = "SEO Optimization"
+  url = "/seo-optimization/"
+  weight = 4
+
+[[menus.main]]
+  identifier = "projects"
+  name = "Projects"
+  weight = 30
+
+[[menus.main]]
+  parent = "projects"
+  identifier = "e-commerce"
+  name = "E-commerce"
+  url = "/e-commerce/"
+  weight = 1
+
+[[menus.main]]
+  parent = "projects"
+  identifier = "portfolio"
+  name = "Portfolio"
+  url = "/portfolio/"
+  weight = 2
+
+[[menus.main]]
+  parent = "projects"
+  identifier = "blog"
+  name = "Blog"
+  url = "/blog/"
+  weight = 3
+
+[[menus.main]]
+  parent = "projects"
+  identifier = "landing-pages"
+  name = "Landing Pages"
+  url = "/landing-pages/"
+  weight = 4
+
+[[menus.main]]
+  identifier = "resources"
+  name = "Resources"
+  weight = 40
+
+[[menus.main]]
+  parent = "resources"
+  identifier = "tutorials"
+  name = "Tutorials"
+  url = "/tutorials/"
+  weight = 1
+
+[[menus.main]]
+  parent = "resources"
+  identifier = "documentation"
+  name = "Documentation"
+  url = "/documentation/"
+  weight = 2
+
+[[menus.main]]
+  parent = "resources"
+  identifier = "community"
+  name = "Community"
+  url = "/community/"
+  weight = 3
+
+[[menus.main]]
+  parent = "resources"
+  identifier = "support"
+  name = "Support"
+  url = "/support/"
+  weight = 4

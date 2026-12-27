@@ -1,7 +1,8 @@
 # UIComposer Site Configuration
 title = "Solaris Software Studio"
 tagline = "Software Hottest Software"
-site_url = "https://solarisstudio.github.io"
+favicon = "uploads/images/SolarisLogo.png"
+site_url = "https://www.solarissoftwarestudio.co.za/"
 admin_user = "solaris"
 admin_email = ""
 home_slug = "_index"
